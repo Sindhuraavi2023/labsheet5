@@ -1,0 +1,6 @@
+projectKey=first-project
+serverUrl=http://localhost:9000
+serverVersion=26.3.0.120487
+dashboardUrl=http://localhost:9000/dashboard?id=first-project
+ceTaskId=39314a9a-3e61-40ca-92e5-63c0ad4a95c0
+ceTaskUrl=http://localhost:9000/api/ce/task?id=39314a9a-3e61-40ca-92e5-63c0ad4a95c0
